@@ -5,6 +5,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
@@ -39,30 +42,72 @@
     </div>
   </nav>
 
-  <section id="home" class="hero-section">
+  <section id="home" class="hero-section" aria-labelledby="hero-name">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-6 col-xl-6">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 order-2 order-lg-1">
           <div class="hero-text">
-            <h1>Peter John Emanuelle Nuñez</h1>
-            <h3>Information Technology Student</h3>
-            <p>Aspiring Front-end Developer</p>
-            <a href="#about" class="btn-teal">ABOUT ME</a>
+            <p class="hero-eyebrow fade-up">Hello, I'm</p>
+            <h1 id="hero-name" class="hero-name fade-up">
+              <span>Peter John</span>
+              <span>Emanuelle Nuñez</span>
+            </h1>
+            <p class="hero-role fade-up">Information Technology Student</p>
+            <p class="hero-subtitle fade-up">
+              <i class="bi bi-code-slash" aria-hidden="true"></i>
+              Aspiring Full Stack Developer
+            </p>
+            <p class="hero-intro fade-up">
+              I enjoy building responsive websites and creating user-friendly interfaces.
+              As a BSIT student, I'm exploring web development, UI/UX design, software development,
+              and data analytics — learning something new with every project.
+            </p>
 
-            <div class="social-icons">
-              <a href="https://github.com/peterjohnemn" target="_blank"><i class="bi bi-github"></i></a>
-              <a href="mailto:nunezpeter22@gmail.com" target="_blank"><i class="bi bi-envelope-fill"></i></a>
-              <a href="https://www.linkedin.com/in/peter-nu%C3%B1ez-75275132a/" target="_blank"><i
-                  class="bi bi-linkedin"></i></a>
-              <a href="https://www.facebook.com/peterjohnemn" target="_blank"><i class="bi bi-facebook"></i></a>
+            <div class="hero-actions fade-up">
+              <a href="#projects" class="btn-hero btn-hero-primary">
+                <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+                View My Projects
+              </a>
+              <a href="resume/NUÑEZ, PETER JOHN EMANUELLE_RESUME.pdf" class="btn-hero btn-hero-outline" target="_blank" rel="noopener noreferrer"
+                aria-label="View resume (PDF, opens in a new tab)">
+                <i class="bi bi-file-earmark-person" aria-hidden="true"></i>
+                View Resume
+              </a>
             </div>
+
+            <ul class="social-icons fade-up" aria-label="Social media links">
+              <li>
+                <a href="https://github.com/peterjohnemn" target="_blank" rel="noopener noreferrer"
+                  aria-label="GitHub (opens in a new tab)">
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/peterjohnemn" target="_blank" rel="noopener noreferrer"
+                  aria-label="LinkedIn (opens in a new tab)">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:nunezpeter22@gmail.com" aria-label="Email nunezpeter22@gmail.com">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/peterjohnemn" target="_blank" rel="noopener noreferrer"
+                  aria-label="Facebook (opens in a new tab)">
+                  <i class="bi bi-facebook" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
 
-        <div class="col-lg-6 col-xl-6">
-          <div class="hero-image">
-            <div class="image-bg">
-              <img src="image/main.jpg" alt="Peter" class="rounded-image">
+        <div class="col-lg-5 order-1 order-lg-2">
+          <div class="hero-image fade-up">
+            <div class="image-frame">
+              <img src="image/main.jpg" alt="Portrait of Peter John Emanuelle Nuñez in a black suit and tie"
+                class="rounded-image" width="600" height="600">
             </div>
           </div>
         </div>
@@ -108,7 +153,8 @@
               <h5 class="card-title fw-bold">Gadget Specification</h5>
               <p class="card-text">A sleek presentation detailing the innovative design, adaptive triggers, and haptic
                 feedback technology of the PlayStation 5 DualSense controller.</p>
-              <a href="https://peterjohnemn.github.io/gadget-spec/" class="btn btn-teal" target="_blank" rel="noopener noreferrer">VIEW</a>
+              <a href="https://peterjohnemn.github.io/gadget-spec/" class="btn btn-teal" target="_blank"
+                rel="noopener noreferrer">VIEW</a>
             </div>
           </div>
         </div>
@@ -120,23 +166,25 @@
               <h5 class="card-title fw-bold">Christ The Redeemer</h5>
               <p class="card-text">An informative project highlighting the cultural and historical significance of Rio
                 de Janeiro’s iconic monument.</p>
-              <a href="https://peterjohnemn.github.io/Christ-redeemer/" class="btn btn-teal" target="_blank" rel="noopener noreferrer">VIEW</a>
+              <a href="https://peterjohnemn.github.io/Christ-redeemer/" class="btn btn-teal" target="_blank"
+                rel="noopener noreferrer">VIEW</a>
             </div>
           </div>
         </div>
 
-          <div class="col-md-4">
-            <div class="card h-100">
-              <img src="image/3.png" class="card-img-top" alt="Cigarette Gallery">
-              <div class="card-body text-center">
-                <h5 class="card-title fw-bold">Cigarette Gallery</h5>
-                <p class="card-text">An educational gallery project presenting cigarette brands with structured data,
-                  interactive features,
-                  and health warnings to raise awareness responsibly.</p>
-                <a href="https://peterjohnemn.github.io/gallery/" class="btn btn-teal" target="_blank" rel="noopener noreferrer">VIEW</a>
-              </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="image/3.png" class="card-img-top" alt="Cigarette Gallery">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Cigarette Gallery</h5>
+              <p class="card-text">An educational gallery project presenting cigarette brands with structured data,
+                interactive features,
+                and health warnings to raise awareness responsibly.</p>
+              <a href="https://peterjohnemn.github.io/gallery/" class="btn btn-teal" target="_blank"
+                rel="noopener noreferrer">VIEW</a>
             </div>
           </div>
+        </div>
 
         <div class="col-md-4">
           <div class="card h-100">
@@ -144,12 +192,13 @@
             <div class="card-body text-center">
               <h5 class="card-title fw-bold">Avatar The Last Airbender</h5>
               <p class="card-text">An API project featuring the characters of Avatar: The Last Airbender.</p>
-              <a href="https://peterjohnemn.github.io/api/" class="btn btn-teal" target="_blank" rel="noopener noreferrer">VIEW</a>
+              <a href="https://peterjohnemn.github.io/api/" class="btn btn-teal" target="_blank"
+                rel="noopener noreferrer">VIEW</a>
             </div>
           </div>
-         </div>
         </div>
       </div>
+    </div>
   </section>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
