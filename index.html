@@ -16,27 +16,32 @@
 
 <body>
 
-  <nav class="navbar navbar-expand-lg navbar-light fixed-top glass-navbar">
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top glass-navbar" aria-label="Main navigation">
     <div class="container d-flex align-items-center justify-content-between">
-      <a class="navbar-brand fw-bold" href="#">
-        <img src="image/Nuñez_logo.svg" alt="My Logo" class="navbar-logo">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="image/Nuñez_logo.svg" alt="PJE logo, go to Home" class="navbar-logo">
       </a>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item">
-            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="about.html">About</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="cv.html">CV</a>
           </li>
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html">Projects</a>
+          </li>
+          <!-- New page: copy one <li> above, change the link, and repeat it in every HTML file -->
         </ul>
       </div>
     </div>
@@ -64,14 +69,13 @@
             </p>
 
             <div class="hero-actions fade-up">
-              <a href="#projects" class="btn-hero btn-hero-primary">
+              <a href="projects.html" class="btn-hero btn-hero-primary">
                 <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
                 View My Projects
               </a>
-              <a href="resume/NUÑEZ, PETER JOHN EMANUELLE_RESUME.pdf" class="btn-hero btn-hero-outline" target="_blank" rel="noopener noreferrer"
-                aria-label="View resume (PDF, opens in a new tab)">
+              <a href="cv.html" class="btn-hero btn-hero-outline">
                 <i class="bi bi-file-earmark-person" aria-hidden="true"></i>
-                View Resume
+                View CV
               </a>
             </div>
 
@@ -108,92 +112,6 @@
             <div class="image-frame">
               <img src="image/main.jpg" alt="Portrait of Peter John Emanuelle Nuñez in a black suit and tie"
                 class="rounded-image" width="600" height="600">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="about" class="about-section text-center py-5">
-    <div class="container">
-      <h2 class="text-center fw-bold mb-4">About Me</h2>
-      <div class="row justify-content-center">
-        <div class="col-md-8">
-          <p class="lead text-center">
-            Hello! I’m <strong>Peter John Emanuelle Nuñez</strong>, a college student passionate about front-end web
-            development.
-            I love building responsive and user-friendly websites that bring ideas to life through design and
-            functionality.
-          </p>
-          <p class="text-center">
-            My goal is to grow as a front-end developer while learning modern web technologies.
-            Beyond coding, I enjoy exploring creative designs and improving my UI/UX skills to deliver meaningful
-            digital experiences.
-          </p>
-          <div class="text-center mt-4">
-            <a href="#projects" class="btn btn-teal">See My Work</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="projects" class="projects-section py-5">
-    <div class="container">
-      <h2 class="text-center mb-5 fw-bold">My Projects</h2>
-
-      <div class="row justify-content-center g-4">
-        <div class="col-md-4">
-          <div class="card h-100">
-            <img src="image/1.png" class="card-img-top" alt="Device Spec">
-            <div class="card-body text-center">
-              <h5 class="card-title fw-bold">Gadget Specification</h5>
-              <p class="card-text">A sleek presentation detailing the innovative design, adaptive triggers, and haptic
-                feedback technology of the PlayStation 5 DualSense controller.</p>
-              <a href="https://peterjohnemn.github.io/gadget-spec/" class="btn btn-teal" target="_blank"
-                rel="noopener noreferrer">VIEW</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card h-100">
-            <img src="image/2.png" class="card-img-top" alt="Christ The Redeemer">
-            <div class="card-body text-center">
-              <h5 class="card-title fw-bold">Christ The Redeemer</h5>
-              <p class="card-text">An informative project highlighting the cultural and historical significance of Rio
-                de Janeiro’s iconic monument.</p>
-              <a href="https://peterjohnemn.github.io/Christ-redeemer/" class="btn btn-teal" target="_blank"
-                rel="noopener noreferrer">VIEW</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card h-100">
-            <img src="image/3.png" class="card-img-top" alt="Cigarette Gallery">
-            <div class="card-body text-center">
-              <h5 class="card-title fw-bold">Cigarette Gallery</h5>
-              <p class="card-text">An educational gallery project presenting cigarette brands with structured data,
-                interactive features,
-                and health warnings to raise awareness responsibly.</p>
-              <a href="https://peterjohnemn.github.io/gallery/" class="btn btn-teal" target="_blank"
-                rel="noopener noreferrer">VIEW</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card h-100">
-            <img src="image/4.png" class="card-img-top" alt="Christ The Redeemer">
-            <div class="card-body text-center">
-              <h5 class="card-title fw-bold">Avatar The Last Airbender</h5>
-              <p class="card-text">An API project featuring the characters of Avatar: The Last Airbender.</p>
-              <a href="https://peterjohnemn.github.io/api/" class="btn btn-teal" target="_blank"
-                rel="noopener noreferrer">VIEW</a>
             </div>
           </div>
         </div>
